@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0-beta.23",
-  "build": 1255,
-  "date": "2026-12-13T00:47:51Z",
-  "notes": "## 0.2.0-beta.23\n\n- 连接方式选「自动」或 Tailscale 时，提示需要先安装 Tailscale，并找客服把这台设备分享给你。默认的 Cloudflare 不需要。\n- 修复：第一次连上主机时，输入框里还没发出去的文字会丢；断线时排队的消息，在侧栏直接点开对话后没有出现。\n- 按小时座位：不再在每轮回答后用同一模型额外生成「建议的下一句」，省掉这部分模型费；余额不足 $1 时，整点前的心跳不会再多扣下一小时。\n\n---\n\n- Choosing Auto or Tailscale under Connection now explains that you need Tailscale installed and the machine shared with you by support. Cloudflare, the default, needs nothing.\n- Fixed: text typed before the first connection was lost; prompts queued while offline did not show up when you picked a conversation in the sidebar.\n- Hourly seats: no more extra next-reply suggestion with the same model after each turn, which saves that model cost; with under $1 left, a heartbeat just before the hour no longer charges the next hour.\n",
-  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.23",
+  "version": "0.2.0-beta.24",
+  "build": 1281,
+  "date": "2026-12-15T05:03:30Z",
+  "notes": "## 0.2.0-beta.24\n\n- 按小时座位改成座位池：付了费的合同一直有效，座位在你连接时才分配，空闲 10 分钟后让给别人，你的数据一直保留。主机暂时满了会提示并自动重试。\n- 主机上某个 API key 的额度用完时，自动换下一个 key，不再直接报错。\n- 修复：网络短暂中断后，Mac 端可能停在「未连接」不再重试。\n\n---\n\n- Hourly seats are now pooled: a paid contract stays valid, a seat is assigned when you connect and released after 10 idle minutes, and your data is kept. If the host is full you'll see a notice and the app retries automatically.\n- When an API key on the host runs out of credit, the host switches to the next key instead of returning an error.\n- Fixed: after a brief network drop the Mac app could stay on \"Not connected\" without retrying.\n",
+  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.24",
   "critical": false,
-  "min_client": null,
+  "min_client": "0.2.0-beta.24",
   "min_agentd": null,
   "client": {
-    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.23/Pilothouse-0.2.0-beta.23.zip",
-    "sha256": "be951518535d5ee38ba4d8376e10f7dd185970d1ace7d590ec05fcd838bbf1e2",
-    "size": 17322915
+    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.24/Pilothouse-0.2.0-beta.24.zip",
+    "sha256": "8360454dc774245cf28a8f3d11c8c24b78c9c1050469fd23f3ca6f71833dcd9f",
+    "size": 17443792
   }
 }
