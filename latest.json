@@ -5,7 +5,7 @@
   "notes": "## 0.2.0-beta.26\n\n- 组织主机：公司成员能在主机列表里看到并使用公司分配的主机。\n- 「把这台 Mac 加入组织」：在设置里用注册码把自己的 Mac 交给公司的管理后台统一调配。\n- 充值订单页新增「立即支付」按钮，支付完成后回到应用。\n- 主机程序 agentd：座位池余额不足时的暂停与恢复更稳；主机上报带序号，乱序的上报不再覆盖新状态。\n\n- Organisation hosts: members see and use the hosts their company assigned to them.\n- \"Add this Mac to an organisation\" in Settings, using an enrolment code.\n- Top-up orders have a \"Pay now\" button and return to the app after payment.\n- agentd: steadier pause/resume when a seat-pool balance runs out; host reports carry a sequence number.\n",
   "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.26",
   "critical": false,
-  "min_client": null,
+  "min_client": "0.2.0-beta.24",
   "min_agentd": null,
   "client": {
     "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.26/Pilothouse-0.2.0-beta.26.zip",
