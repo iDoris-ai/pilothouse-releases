@@ -1,0 +1,9 @@
+{
+  "version": "0.3.5",
+  "build": 8,
+  "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/android-v0.3.5/Pilothouse-0.3.5.apk",
+  "sha256": "2b8741f7128e92730791fc612ee61d3aedd5cbffdf0443d0f67b7e157fc69c15",
+  "notes": "应用内更新：以后有新版本会在应用里提示，点「更新」即可下载安装。支持座位池主机。空座位页给出明确指引。\nIn-app updates: new versions are announced inside the app; tap Update to download and install. Seat-pool hosts supported. Clearer guidance when no seat is listed.",
+  "min_build": 0,
+  "date": "2026-12-16T03:59:17Z"
+}
