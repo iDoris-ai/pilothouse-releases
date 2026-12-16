@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0-beta.26",
-  "build": 1341,
-  "date": "2026-12-16T04:47:44Z",
-  "notes": "## 0.2.0-beta.26\n\n- 组织主机：公司成员能在主机列表里看到并使用公司分配的主机。\n- 「把这台 Mac 加入组织」：在设置里用注册码把自己的 Mac 交给公司的管理后台统一调配。\n- 充值订单页新增「立即支付」按钮，支付完成后回到应用。\n- 主机程序 agentd：座位池余额不足时的暂停与恢复更稳；主机上报带序号，乱序的上报不再覆盖新状态。\n\n- Organisation hosts: members see and use the hosts their company assigned to them.\n- \"Add this Mac to an organisation\" in Settings, using an enrolment code.\n- Top-up orders have a \"Pay now\" button and return to the app after payment.\n- agentd: steadier pause/resume when a seat-pool balance runs out; host reports carry a sequence number.\n",
-  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.26",
+  "version": "0.2.0-beta.27",
+  "build": 1357,
+  "date": "2026-12-16T07:31:35Z",
+  "notes": "## 0.2.0-beta.27\n\n- 修复：座位空闲被收回后，第一次进入会报「分配座位失败」、要再点一次才能进。现在第一次就能连上。\n- 会话带「最后活动时间」，列表按最近使用排序更准确。\n- 主机程序 agentd：支持企业成员在主机上绑定自己的 Claude 账号（由企业管理后台发起）。\n\n- Fixed: after an idle seat was reclaimed, the first attempt failed and a second tap was needed. The first attempt now connects.\n- Sessions carry a last-activity time, so the list sorts by recent use.\n- agentd: organisation members can bind their own Claude account on a host (started from the admin console).\n",
+  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.27",
   "critical": false,
   "min_client": "0.2.0-beta.24",
   "min_agentd": null,
   "client": {
-    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.26/Pilothouse-0.2.0-beta.26.zip",
-    "sha256": "28ef2ef8c01716827b3b6b91ee0eed44c17b7acfe00353f9620ea5436a911c47",
-    "size": 17752445
+    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.27/Pilothouse-0.2.0-beta.27.zip",
+    "sha256": "92ad727d8e09f320b0d0fba9c03d38b74fd97451972317ba6e8f2237b5b709d7",
+    "size": 17752440
   }
 }
