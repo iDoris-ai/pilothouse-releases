@@ -1,9 +1,9 @@
 {
-  "version": "0.3.5",
-  "build": 8,
-  "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/android-v0.3.5/Pilothouse-0.3.5.apk",
-  "sha256": "2b8741f7128e92730791fc612ee61d3aedd5cbffdf0443d0f67b7e157fc69c15",
-  "notes": "应用内更新：以后有新版本会在应用里提示，点「更新」即可下载安装。支持座位池主机。空座位页给出明确指引。\nIn-app updates: new versions are announced inside the app; tap Update to download and install. Seat-pool hosts supported. Clearer guidance when no seat is listed.",
+  "version": "0.3.6",
+  "build": 9,
+  "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/android-v0.3.6/Pilothouse-0.3.6.apk",
+  "sha256": "c134ea58ce4a7fd6876d9fbe4b508d018eaeb9a4f2ec367b5e86a408492aae6f",
+  "notes": "会话列表按时间分组，默认显示最近 20 条，可加载更多、下拉刷新、搜索。修复座位空闲收回后第一次进入失败的问题（需主机升级后生效）。\nSessions are grouped by time, 20 most recent first, with load more, pull to refresh and search. Fixes the failed first attempt after an idle seat was reclaimed (takes effect once the host is upgraded).",
   "min_build": 0,
-  "date": "2026-12-16T03:59:17Z"
+  "date": "2026-12-16T07:32:01Z"
 }
