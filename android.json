@@ -1,9 +1,9 @@
 {
-  "version": "0.3.6",
-  "build": 9,
-  "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/android-v0.3.6/Pilothouse-0.3.6.apk",
-  "sha256": "c134ea58ce4a7fd6876d9fbe4b508d018eaeb9a4f2ec367b5e86a408492aae6f",
-  "notes": "会话列表按时间分组，默认显示最近 20 条，可加载更多、下拉刷新、搜索。修复座位空闲收回后第一次进入失败的问题（需主机升级后生效）。\nSessions are grouped by time, 20 most recent first, with load more, pull to refresh and search. Fixes the failed first attempt after an idle seat was reclaimed (takes effect once the host is upgraded).",
+  "version": "0.3.7",
+  "build": 10,
+  "url": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/android-v0.3.7/Pilothouse-0.3.7.apk",
+  "sha256": "c0372ae6b3a61f47878ff28642ffc481e53ec32da5a79e0c23296ab837a5fae0",
+  "notes": "加入组织后会提示「本组织会归档对话」；付款说明改为发邮件到 jason@idoris.ai 获取充值渠道；下载和更新地址改为 iDoris-ai/pilothouse-releases；按小时托管下单不再选主机。\nAfter joining an organization the app tells you it archives conversations; payment: email jason@idoris.ai for the payment options; downloads and updates now come from iDoris-ai/pilothouse-releases; hourly hosting no longer asks you to pick a host.",
   "min_build": 0,
-  "date": "2026-12-16T07:32:01Z"
+  "date": "2026-12-17T15:16:23Z"
 }
