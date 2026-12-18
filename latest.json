@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0-beta.28",
-  "build": 1402,
-  "date": "2026-12-17T15:15:55Z",
-  "notes": "## 0.2.0-beta.28\n\n- 加入组织后，App 会提示「本组织会归档对话」：你在组织主机上的工作对话经密钥过滤后上传保存，组织管理员可以加密导出。\n- 主机程序 agentd：组织对话归档上传到账号服务（组织可在管理台关闭）；配了多个 Anthropic key 时，先用完第一个再用下一个。\n- 付款说明改为：发邮件到 jason@idoris.ai 获取充值渠道。\n- 下载和更新地址改为 iDoris-ai/pilothouse-releases。\n- 按小时托管下单不再选主机，确认收款后自动分配。\n\n- After joining an organization, the app tells you that the organization archives conversations: your work conversations on its hosts are uploaded after secrets are filtered out, and its admins can export them encrypted.\n- agentd: organization conversation archives are uploaded to the accounts service (organizations can turn this off in the console); with several Anthropic keys, the first is used up before the next.\n- Payment: email jason@idoris.ai to get the payment options.\n- Downloads and updates now come from iDoris-ai/pilothouse-releases.\n- Hourly hosting orders no longer ask you to pick a host; one is assigned when payment is confirmed.\n",
-  "base": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.28",
+  "version": "0.2.0-beta.29",
+  "build": 1422,
+  "date": "2026-12-18T03:43:28Z",
+  "notes": "## Pilothouse 0.2.0-beta.29\n\n- 修复：Mac 版添加按小时托管主机（座位池）时报「The slot has no usable address」「No usable SSH key」，现在点「添加到我的主机」就能连上并开始对话。\n- 修复：旧版座位条目一直显示「睡眠中」，升级后自动迁到新的主机条目。\n- 「添加到我的主机」会自动生成并提交专用 SSH 密钥，不用再单独操作。\n- 设置左栏更简洁：模型服务、用量、扩展、角色、隐私收进「系统设置」；去掉了「通用」上的蓝色焦点框；新手引导暂时关闭。\n- 技术支持时长与官网一致（标准 1 小时/月，高端 2 小时/月）；英文界面价格单位显示 /hour、/month。\n",
+  "base": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.29",
   "critical": false,
   "min_client": null,
   "min_agentd": null,
   "client": {
-    "url": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.28/Pilothouse-0.2.0-beta.28.zip",
-    "sha256": "df2a3be5e1dcd6fd5bc19e4f78183ec6cdbac14e5c07f976847bf194ba728a82",
-    "size": 17778987
+    "url": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.29/Pilothouse-0.2.0-beta.29.zip",
+    "sha256": "65a0a03a36309159f88b3b76daaeaa323c8739ac6d5f78d35d04e4b53b1358c5",
+    "size": 17768986
   }
 }
