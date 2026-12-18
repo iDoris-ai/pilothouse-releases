@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0-beta.29",
-  "build": 1422,
-  "date": "2026-12-18T03:43:28Z",
-  "notes": "## Pilothouse 0.2.0-beta.29\n\n- 修复：Mac 版添加按小时托管主机（座位池）时报「The slot has no usable address」「No usable SSH key」，现在点「添加到我的主机」就能连上并开始对话。\n- 修复：旧版座位条目一直显示「睡眠中」，升级后自动迁到新的主机条目。\n- 「添加到我的主机」会自动生成并提交专用 SSH 密钥，不用再单独操作。\n- 设置左栏更简洁：模型服务、用量、扩展、角色、隐私收进「系统设置」；去掉了「通用」上的蓝色焦点框；新手引导暂时关闭。\n- 技术支持时长与官网一致（标准 1 小时/月，高端 2 小时/月）；英文界面价格单位显示 /hour、/month。\n",
-  "base": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.29",
+  "version": "0.2.0-beta.30",
+  "build": 1441,
+  "date": "2026-12-18T08:54:36Z",
+  "notes": "## Pilothouse 0.2.0-beta.30\n\n- 新对话不用再选主机：发送时自动挑能用的那台。这台 Mac 没有模型服务时，会依次换到你自己的远程主机或按小时托管主机。文字、附件、项目一起带过去；主机还没连上时先排队，连上后自动发出。\n- 日常界面不再显示主机：模型菜单只写「我的订阅」「我的 API Key」「按小时」「包月」这些付费来源，自己的订阅排在前面。需要时在「设置 → 通用」里打开「显示主机」，恢复主机名，也能指定主机。\n- 第一次用按小时计费发出对话时，会提示一次。\n- 「自动」连接改为 Cloudflare 和 Tailscale 同时连，谁先通用谁，和手机版一致。\n- 修复：已经登录还弹「这台主机需要登录 Pilothouse 账号」。\n- 修复：托管主机的账号凭据失效时，误报「Claude 订阅还没登录」；现在会自动重新补交凭据，并显示正确的说明。\n- 连托管主机时不再提示「直连不可用」「先配置模型服务」这类不相关的信息。\n",
+  "base": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.30",
   "critical": false,
   "min_client": null,
   "min_agentd": null,
   "client": {
-    "url": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.29/Pilothouse-0.2.0-beta.29.zip",
-    "sha256": "65a0a03a36309159f88b3b76daaeaa323c8739ac6d5f78d35d04e4b53b1358c5",
-    "size": 17768986
+    "url": "https://github.com/iDoris-ai/pilothouse-releases/releases/download/v0.2.0-beta.30/Pilothouse-0.2.0-beta.30.zip",
+    "sha256": "9dbce9999217e7b678838eb519f8821adc3d20b49680dc76176cb4075f6f1c1e",
+    "size": 17921815
   }
 }
